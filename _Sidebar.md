@@ -1,6 +1,4 @@
-# Welcome
-- <a href="."><b>Home</b></a>
-
+# [Home](.)
 # Contents
 <details>
 <Summary><a href="./생성-및-폐기"><b>생성 및 폐기</b></a></Summary>
