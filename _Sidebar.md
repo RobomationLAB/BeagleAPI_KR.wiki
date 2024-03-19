@@ -1,7 +1,7 @@
 ## [Home](.)
 ## [1. 생성 및 폐기](./생성-및-폐기)
 <details>
-<Summary><a href="./생성-및-폐기/비글-생성">비글 생성</a></Summary>
+<Summary><a href="./생성-및-폐기#비글-생성">비글 생성</a></Summary>
 
 * <a href="./생성-및-폐기#beagle">Beagle()</a>
 * <a href="./생성-및-폐기#beagleindex">Beagle(index)</a>
@@ -9,7 +9,7 @@
 * <a href="./생성-및-폐기#beagleindex-port_name">Beagle(index, port_name)</a>
 </details>
 <details>
-<Summary><a href="./생성-및-폐기/비글-폐기">비글 폐기</a></Summary>
+<Summary><a href="./생성-및-폐기#비글-폐기">비글 폐기</a></Summary>
 
 * <a href="./생성-및-폐기#dispose">dispose()</a>
 * <a href="./생성-및-폐기#reset">reset()</a>
