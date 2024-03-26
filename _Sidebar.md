@@ -146,7 +146,38 @@
 
 <br>
 
-# [소리](https://github.com/tjdtnxx/Personal_tjdtn/wiki/소리)
+# [소리](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리)
+
+<details>
+    <summary>
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#소리-제어">
+            소리 제어
+        </a>
+    </summary>
+
+- [buzzer(hz)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#buzzerhz)
+- [tempo(bpm)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#tempobpm)
+- [note(pitch)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#notepitch)
+- [note(pitch, beats)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#notepitch-beats)
+
+</details>
+
+
+<details>
+    <summary>
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#사운드-아이디-제어">
+            사운드 아이디 제어
+        </a>
+    </summary>
+
+- [sound(sound_id)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#soundsound_id)
+- [sound(sound_id, repeat)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#soundsound_id-repeat)
+- [sound_until_done(sound_id)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#sound_until_donesound_id)
+- [sound_until_done(sound_id, repeat)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#sound_until_donesound_id-repeat)
+- [beep()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#beep)
+
+</details>
+
 
 
 <br>
