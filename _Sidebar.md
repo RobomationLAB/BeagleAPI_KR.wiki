@@ -250,7 +250,48 @@
 
 <br>
 
-# [서보 모터](https://github.com/tjdtnxx/Personal_tjdtn/wiki/서보-모터)
+# [서보 모터](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터)
+
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#각도-설정-1">각도 설정</a></summary>
+
+- [servo_output_a(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_adegree)
+- [servo_output_b(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_bdegree)
+- [servo_output_c(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_cdegree)
+- [servo_output_a_until_done(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_a_until_donedegree)
+- [servo_output_b_until_done(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_b_until_donedegree)
+- [servo_output_c_until_done(degree)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_output_c_until_donedegree)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#속도-설정-1">속도 설정</a></summary>
+
+- [servo_speed_a(speed)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_speed_aspeed)
+- [servo_speed_b(speed)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_speed_bspeed)
+- [servo_speed_c(speed)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_speed_cspeed)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#서보모터-종료-1">서보 모터 종료</a></summary>
+
+- [release_servo_a()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#release_servo_a)
+- [release_servo_b()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#release_servo_b)
+- [release_servo_c()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#release_servo_c)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#각도-반환-1">각도 반환</a></summary>
+
+- [servo_input_a()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_input_a)
+- [servo_input_b()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_input_b)
+- [servo_input_c()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/서보-모터#servo_input_c)
+
+</details>
+
 
 
 <br>
