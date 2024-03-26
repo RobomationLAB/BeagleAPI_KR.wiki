@@ -182,7 +182,70 @@
 
 <br>
 
-# [센서](https://github.com/tjdtnxx/Personal_tjdtn/wiki/센서)
+# [센서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서)
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#블루투스-온도-센서-1">블루투스, 온도 센서</a></summary>
+
+- [signal_strength()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#signal_strength)
+- [temperature()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#temperature)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#바퀴-회전량-감지-센서-1">바퀴 회전량 감지 센서</a></summary>
+
+- [left_encoder()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#left_encoder)
+- [right_encoder()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#right_encoder)
+- [reset_encoder()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#reset_encoder)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#가속도-감지-센서-1">가속도 감지 센서</a></summary>
+
+- [accelerometer_x()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#accelerometer_x)
+- [accelerometer_y()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#accelerometer_y)
+- [accelerometer_z()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#accelerometer_z)
+- [accelerometer()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#accelerometer)
+- [raw_accelerometer_x()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_accelerometer_x)
+- [raw_accelerometer_y()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_accelerometer_y)
+- [raw_accelerometer_z()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_accelerometer_z)
+- [raw_accelerometer()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_accelerometer)
+- [scale_accelerometer()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#scale_accelerometer)
+- [listen_accelerometer(fn, interpolation=None)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#listen_accelerometerfn-interpolationnone)
+- [listen_raw_accelerometer(fn, interpolation=None)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#listen_raw_accelerometerfn-interpolationnone)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#회전-감지-센서-1">회전 감지 센서</a></summary>
+
+- [gyroscope_x()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope_x)
+- [gyroscope_y()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope_y)
+- [gyroscope_z()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope_z)
+- [gyroscope()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope)
+- [raw_gyroscope_x()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_gyroscope_x)
+- [raw_gyroscope_y()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_gyroscope_y)
+- [raw_gyroscope_z()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_gyroscope_z)
+- [raw_gyroscope()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#raw_gyroscope)
+- [scale_gyroscope()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#scale_gyroscope)
+- [listen_gyroscope(fn, interpolation=None)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#listen_gyroscopefn-interpolationnone)
+- [listen_raw_gyroscope(fn, interpolation=None)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#listen_raw_gyroscopefn-interpolationnone)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#기울기-배터리-시간-센서-1">기울기, 배터리, 시간 센서</a></summary>
+
+- [tilt()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#tilt)
+- [battery_state()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#battery_state)
+- [charge_state()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#charge_state)
+- [timestamp_basic()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#timestamp_basic)
+- [timestamp_imu()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#timestamp_imu)
+
+</details>
+
 
 
 <br>
