@@ -336,6 +336,36 @@
 
 <br>
 
-# [전역함수](https://github.com/tjdtnxx/Personal_tjdtn/wiki/전역함수)
+# [전역 함수](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수)
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#해제-다중-작동-포트-출력-콜백-함수-1">해제, 다중 작동, 시리얼 포트 출력, 콜백함수</a></summary>
+
+- [dispose()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#dispose)
+- [parallel(function1, function2, ...)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#parallelfunction1-function2-)
+- [parallel((function1, args1), (function2, args2), ...)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#parallelfunction1-args1-function2-args2-)
+- [scan()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#scan)
+- [set_executable(execute)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#set_executableexecute)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#대기-함수-1">대기 함수</a></summary>
+
+- [wait(milliseconds)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#waitmilliseconds)
+- [wait_until(evaluate)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#wait_untilevaluate)
+- [wait_until(evaluate, args)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#wait_untilevaluate-args)
+- [wait_until_ready()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#wait_until_ready)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#조건-함수-1">조건 함수</a></summary>
+
+- [when_do(when, do)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#when_dowhen-do)
+- [when_do(when, do, args)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/전역-함수#when_dowhen-do-args)
+
+</details>
+
 
 
