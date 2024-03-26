@@ -296,7 +296,42 @@
 
 <br>
 
-# [LiDar](https://github.com/tjdtnxx/Personal_tjdtn/wiki/lidar)
+# [LiDar](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar)
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#라이다-시작-1">라이다 시작</a></summary>
+
+- [start_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#start_lidar)
+- [stop_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#stop_lidar)
+- [is_lidar_ready()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#is_lidar_ready)
+- [wait_until_lidar_ready()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#wait_until_lidar_ready)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#라이다-측정-1">라이다 측정</a></summary>
+
+- [lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar)
+- [left_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#left_lidar)
+- [right_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#right_lidar)
+- [front_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#front_lidar)
+- [rear_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#rear_lidar)
+- [left_front_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#left_front_lidar)
+- [right_front_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#right_front_lidar)
+- [left_rear_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#left_rear_lidar)
+- [right_rear_lidar()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#right_rear_lidar)
+
+</details>
+
+<details>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#라이다-시각화-1">라이다 시각화</a></summary>
+
+- [resolution()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#resolution)
+- [lidar_chart()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_chart)
+- [lidar_mode(mode)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_mode_mode)
+
+</details>
+
 
 
 <br>
