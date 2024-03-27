@@ -1,4 +1,4 @@
-# [Intro](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
+# [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
 
 <br>
 
