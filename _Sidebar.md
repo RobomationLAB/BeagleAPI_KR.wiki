@@ -122,7 +122,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/#바퀴-제어">
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/바퀴-움직임#바퀴-제어">
             바퀴 제어
         </a>
     </summary>
