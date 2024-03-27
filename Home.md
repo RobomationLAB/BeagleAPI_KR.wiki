@@ -14,7 +14,7 @@ Beagle Python API를 시작하기 전에 먼저 [시작하기에 앞서](https:/
 
 <br><br>
 
-만약 파이썬 설치가 처음이라면, [초보자를 위한 파이썬 설치 방법](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/초보자를-위한-파이썬-설치가이드)을 클릭하세요.
+만약 파이썬 설치가 처음이라면, [초보자를 위한 파이썬 설치 가이드](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/초보자를-위한-파이썬-설치-가이드)을 클릭하세요.
 
 
 
