@@ -15,5 +15,9 @@ Beagle Python API를 시작하기 전에 먼저 [Intro](https://github.com/Robom
 
 
 <br><br>
->공식 홈페이지: [로보메이션](https://www.robomation.net)<br>
+><a href="https://www.robomation.net" target="_blank">www.robomation.net</a><br>
 `roboid version-1.6.4`
+
+
+
+
