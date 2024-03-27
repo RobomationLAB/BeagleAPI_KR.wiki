@@ -8,8 +8,9 @@
 
 우측 사이드바 목차에서 **도움말**을 보고싶은 **목차**를 선택하세요.
 
+<br>
 
-Beagle Python API를 시작하기 전에 [Intro](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)를 먼저 열람하시길 권장합니다.
+Beagle Python API를 시작하기 전에 먼저 [Intro](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)를 열람하시길 권장합니다.
 
 
 
