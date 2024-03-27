@@ -119,8 +119,6 @@
 
 </details>
 
-https://github.com/RobomationLAB/BeagleAPI_KR/wiki/
-
 
 <details>
     <summary>
