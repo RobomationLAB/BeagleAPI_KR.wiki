@@ -150,7 +150,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#소리-제어">
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#소리-제어-1">
             소리 제어
         </a>
     </summary>
@@ -165,7 +165,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#사운드-아이디-제어">
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#사운드-아이디-제어-1">
             사운드 아이디 제어
         </a>
     </summary>
