@@ -80,7 +80,7 @@
 <details>
     <summary>
         <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/바퀴-움직임#스핀">
-            왼쪽으로 스핀
+            스핀 (왼쪽, 오른쪽)
         </a>
     </summary>
 
