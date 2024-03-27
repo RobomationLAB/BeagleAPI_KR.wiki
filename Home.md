@@ -10,7 +10,7 @@
 
 <br>
 
-Beagle Python API를 시작하기 전에 먼저 [Intro](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)를 열람하시길 권장합니다.
+Beagle Python API를 시작하기 전에 먼저 [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)를 열람하시길 권장합니다.
 
 
 
