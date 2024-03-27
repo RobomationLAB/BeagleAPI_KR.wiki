@@ -7,7 +7,7 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/생성-및-해제#생성">
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/생성-및-해제#비글-생성">
             비글 생성
         </a>
     </summary>
