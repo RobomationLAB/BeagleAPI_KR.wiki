@@ -1,8 +1,8 @@
-
-- ### [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
-- ### [초보자를 위한 파이썬 설치 가이드](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/초보자를-위한-파이썬-설치-가이드)
+# [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
 
 <br>
+
+
 
 # [생성 및 해제](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/생성-및-해제)
 
@@ -152,23 +152,40 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#소리-제어-1">
-            소리 제어
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#주파수-제어-1">
+            주파수 제어
         </a>
     </summary>
 
 - [buzzer(hz)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#buzzerhz)
 - [tempo(bpm)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#tempobpm)
+
+</details>
+
+
+
+
+
+<details>
+    <summary>
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#note-제어-1">
+            NOTE 제어
+        </a>
+    </summary>
+
 - [note(pitch)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#notepitch)
 - [note(pitch, beats)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#notepitch-beats)
 
 </details>
 
 
+
+
+
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#sound_id-제어-1">
-            사운드 아이디 제어
+        <a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/소리#멜로디-제어-1">
+            멜로디 제어
         </a>
     </summary>
 
