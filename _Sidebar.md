@@ -348,7 +348,7 @@
 
 - [resolution()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#resolution)
 - [lidar_chart()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_chart)
-- [lidar_mode(mode)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_mode_mode)
+- [lidar_mode(mode)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_modemode)
 
 </details>
 
