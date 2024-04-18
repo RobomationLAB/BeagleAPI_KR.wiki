@@ -8,7 +8,7 @@
 
 Beagle Python API를 시작하기 전에 먼저 [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)를 열람하시길 권장합니다.
 
-![68747470733a2f2f726f626f6d6174696f6e2e6e65742f77702f77702d636f6e74656e742f75706c6f6164732f323032342f30332f626561676c655f322d31353030783530302e6a7067](https://github.com/RobomationLAB/BeagleAPI_KR/assets/160319639/c43bef77-3f7d-4ea6-b028-5d082e06cfc6)
+![비글배경](https://github.com/RobomationLAB/BeagleAPI_KR/assets/160319639/c43bef77-3f7d-4ea6-b028-5d082e06cfc6)
 
 
 만약 파이썬 설치가 처음이라면, [초보자를 위한 파이썬 설치 가이드](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/초보자를-위한-파이썬-설치-가이드)을 클릭하세요.
