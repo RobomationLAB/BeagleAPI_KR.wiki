@@ -1,6 +1,6 @@
-- ### [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
+### [시작하기에 앞서](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/시작하기에-앞서)
 
-- ### [초보자를 위한 파이썬 설치 가이드](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
+### [초보자를 위한 파이썬 설치 가이드](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%84%A4%EC%B9%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 <br>
 
 
@@ -239,7 +239,7 @@
 </details>
 
 <details>
-    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#회전-감지-센서-1">회전 감지 센서</a></summary>
+    <summary><a href="https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#각속도-감지-센서-1">각속도 감지 센서</a></summary>
 
 - [gyroscope_x()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope_x)
 - [gyroscope_y()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/센서#gyroscope_y)
@@ -348,7 +348,7 @@
 
 - [resolution()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#resolution)
 - [lidar_chart()](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_chart)
-- [lidar_mode(mode)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_modemode)
+- [lidar_mode(mode)](https://github.com/RobomationLAB/BeagleAPI_KR/wiki/LiDar#lidar_mode_mode)
 
 </details>
 
