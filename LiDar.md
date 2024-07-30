@@ -1,11 +1,13 @@
+
+#### 이 문서의 내용
+
+[라이다 시작](#라이다-시작)<br>
+[라이다 측정](#라이다-측정)<br>
+[라이다 시각화](#라이다-시각화)<br>
+
 이 문서에서는 비글 상단에 연결되어 있는 ToF방식의 nano LiDar를 활용하여 라이다를 시각화 할 수 있고 360도 모든 방향으로의 거리를 측정하여 자율주행 프로그래밍을 할 수 있습니다.
 
-### [라이다 시작](#라이다-시작-1)
-### [라이다 측정](#라이다-측정-1)
-### [라이다 시각화](#라이다-시각화-1)
-
----
-<br><br><br><br>
+<br>
 
 
 
@@ -14,7 +16,9 @@
 
 ## start_lidar()
 
-라이다를 시작합니다.<br>시작한 후 실제 값이 들어오기까지 초기화 시간이 소요됩니다.
+라이다를 시작합니다.
+
+시작한 후 실제 값이 들어오기까지 초기화 시간이 소요됩니다.
 
 ### 코드
 
@@ -73,6 +77,7 @@ beagle.start_lidar()
 
 # 라이다가 준비되었는지 확인합니다.
 value = beagle.is_lidar_ready()
+print(value)
 ```
 
 ---
@@ -94,7 +99,7 @@ beagle = Beagle()
 beagle.start_lidar()
 
 # 라이다가 준비될 때까지 기다립니다.
-value = beagle.wait_until_lidar_ready()
+beagle.wait_until_lidar_ready()
 ```
 
 
@@ -133,6 +138,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서 값을 얻습니다.
 values = beagle.lidar()
+print(values)
 ```
 ---
 
@@ -162,6 +168,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 왼쪽 영역 평균 값을 얻습니다.
 value = beagle.left_lidar()
+print(value)
 ```
 
 ---
@@ -192,6 +199,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 오른쪽 영역 평균 값을 얻습니다.
 value = beagle.right_lidar()
+print(value)
 ```
 
 
@@ -223,6 +231,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 앞쪽 영역 평균 값을 얻습니다.
 value = beagle.front_lidar()
+print(value)
 ```
 
 ---
@@ -256,6 +265,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 뒤쪽 영역 평균 값을 얻습니다.
 value = beagle.rear_lidar()
+print(value)
 ```
 
 ---
@@ -287,6 +297,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 왼쪽 앞 영역 평균 값을 얻습니다.
 value = beagle.left_front_lidar()
+print(value)
 ```
 
 ---
@@ -319,6 +330,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 오른쪽 앞 영역 평균 값을 얻습니다.
 value = beagle.right_front_lidar()
+print(value)
 ```
 
 ---
@@ -347,6 +359,7 @@ beagle.start_lidar()
 
 # 라이다 센서의 왼쪽 뒤 영역 평균 값을 얻습니다.
 value = beagle.left_rear_lidar()
+print(value)
 ```
 
 ---
@@ -382,6 +395,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 오른쪽 뒤 영역 평균 값을 얻습니다.
 value = beagle.right_rear_lidar()
+print(value)
 ```
 
 ---
@@ -399,7 +413,7 @@ value = beagle.right_rear_lidar()
 ## resolution()
 
 라이다 센서의 해상도 값을 반환합니다.<br>
-현재는 1도로 고정되어 있다.
+현재는 1도로 고정되어 있습니다.
 
 
 ### 반환 값
@@ -423,6 +437,7 @@ beagle.wait_until_lidar_ready()
 
 # 라이다 센서의 해상도 값을 얻습니다.
 value = beagle.resolution()
+print(value)
 ```
 
 ---
@@ -442,7 +457,10 @@ beagle.start_lidar()
 beagle.wait_until_lidar_ready()
 
 # 라이다 센서 값들을 차트로 보여줍니다.
-value = beagle.lidar_chart()
+beagle.lidar_chart()
+
+# Ctrl+C 으로 종료합니다.
+wait(-1)
 ```
 
 ---
